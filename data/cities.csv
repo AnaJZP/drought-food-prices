@@ -1,0 +1,71 @@
+city,city_name,municipality,municipality_name,state,match
+01,Área Met. de la Cd. de México,9002,Azcapotzalco,9,manual_amcm
+01,Área Met. de la Cd. de México,9003,Coyoacán,9,manual_amcm
+01,Área Met. de la Cd. de México,9004,Cuajimalpa de Morelos,9,manual_amcm
+01,Área Met. de la Cd. de México,9005,Gustavo A. Madero,9,manual_amcm
+01,Área Met. de la Cd. de México,9006,Iztacalco,9,manual_amcm
+01,Área Met. de la Cd. de México,9007,Iztapalapa,9,manual_amcm
+01,Área Met. de la Cd. de México,9008,La Magdalena Contreras,9,manual_amcm
+01,Área Met. de la Cd. de México,9009,Milpa Alta,9,manual_amcm
+01,Área Met. de la Cd. de México,9010,Álvaro Obregón,9,manual_amcm
+01,Área Met. de la Cd. de México,9011,Tláhuac,9,manual_amcm
+01,Área Met. de la Cd. de México,9012,Tlalpan,9,manual_amcm
+01,Área Met. de la Cd. de México,9013,Xochimilco,9,manual_amcm
+01,Área Met. de la Cd. de México,9014,Benito Juárez,9,manual_amcm
+01,Área Met. de la Cd. de México,9015,Cuauhtémoc,9,manual_amcm
+01,Área Met. de la Cd. de México,9016,Miguel Hidalgo,9,manual_amcm
+01,Área Met. de la Cd. de México,9017,Venustiano Carranza,9,manual_amcm
+02,"Mérida, Yuc.",31050,Mérida,31,auto
+03,"Morelia, Mich.",16053,Morelia,16,auto
+04,"Guadalajara, Jal.",14039,Guadalajara,14,auto
+05,"Monterrey, N.L.",19039,Monterrey,19,auto
+06,"Mexicali, B.C.",2002,Mexicali,2,auto
+07,"Cd. Juárez, Chih.",8037,Juárez,8,auto
+08,"Acapulco, Gro.",12001,Acapulco de Juárez,12,auto
+09,"Culiacán, Sin.",25006,Culiacán,25,auto
+10,"León, Gto.",11020,León,11,auto
+11,"Puebla, Pue.",21114,Puebla,21,auto
+12,"San Luis Potosí, S.L.P.",24028,San Luis Potosí,24,auto
+13,"Tapachula, Chis.",7089,Tapachula,7,auto
+14,"Toluca, Edo. de Méx.",15106,Toluca,15,auto
+15,"Torreón, Coah.",5035,Torreón,5,auto
+16,"Veracruz, Ver.",30193,Veracruz,30,auto
+17,"Villahermosa, Tab.",27004,Centro,27,manual
+18,"Tampico, Tamps.",28038,Tampico,28,auto
+19,"Chihuahua, Chih.",8019,Chihuahua,8,auto
+20,"Hermosillo, Son.",26030,Hermosillo,26,auto
+21,"Monclova, Coah.",5018,Monclova,5,auto
+22,"Córdoba, Ver.",30044,Córdoba,30,auto
+23,"Aguascalientes, Ags.",1001,Aguascalientes,1,auto
+24,"Tijuana, B.C.",2004,Tijuana,2,auto
+25,"Matamoros, Tamps.",28022,Matamoros,28,auto
+26,"Colima, Col.",6002,Colima,6,auto
+27,"La Paz, B.C.S.",3003,La Paz,3,auto
+28,"Chetumal, Q. Roo.",23004,Othón P. Blanco,23,manual
+29,"Jacona, Mich.",16043,Jacona,16,auto
+30,"Fresnillo, Zac.",32010,Fresnillo,32,auto
+31,"Iguala, Gro.",12035,Iguala de la Independencia,12,manual
+32,"Huatabampo, Son.",26033,Huatabampo,26,auto
+33,"Tulancingo, Hgo.",13077,Tulancingo de Bravo,13,auto
+34,"Cortazar, Gto.",11011,Cortazar,11,auto
+35,"Jiménez, Chih.",8036,Jiménez,8,auto
+36,"Durango, Dgo.",10005,Durango,10,auto
+37,"Tepic, Nay.",18017,Tepic,18,auto
+38,"Oaxaca, Oax.",20067,Oaxaca de Juárez,20,auto
+39,"Querétaro, Qro.",22014,Querétaro,22,auto
+40,"Cuernavaca, Mor.",17007,Cuernavaca,17,auto
+41,"Tlaxcala, Tlax.",29033,Tlaxcala,29,auto
+42,"San Andrés Tuxtla, Ver.",30141,San Andrés Tuxtla,30,auto
+43,"Campeche, Camp.",4002,Campeche,4,auto
+44,"Tepatitlán, Jal.",14093,Tepatitlán de Morelos,14,auto
+45,"Tehuantepec, Oax.",20515,Santo Domingo Tehuantepec,20,auto
+46,"Cd. Acuña, Coah.",5002,Acuña,5,auto
+47,"Atlacomulco, Edo. de Méx.",15014,Atlacomulco,15,auto
+48,"Cancún, Q. Roo.",23005,Benito Juárez,23,manual
+49,"Coatzacoalcos, Ver.",30039,Coatzacoalcos,30,auto
+50,"Esperanza, Son.",26018,Cajeme,26,manual
+51,"Izúcar de Matamoros, Pue.",21085,Izúcar de Matamoros,21,auto
+52,"Pachuca, Hgo.",13048,Pachuca de Soto,13,auto
+53,"Saltillo, Coah.",5030,Saltillo,5,auto
+54,"Tuxtla Gutiérrez, Chis.",7101,Tuxtla Gutiérrez,7,auto
+55,"Zacatecas, Zac.",32056,Zacatecas,32,auto

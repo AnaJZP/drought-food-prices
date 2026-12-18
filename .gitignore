@@ -1,0 +1,11 @@
+.env
+.env.*
+*.pem
+*.key
+data/raw/
+data/interim/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+*.docx
+*.pdf

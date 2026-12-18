@@ -1,0 +1,67 @@
+source,siap_name,cpi_item,cpi_item_name
+crop,Aguacate,045,Aguacate
+crop,Durazno,046,Durazno
+crop,Guayaba,047,Guayaba
+crop,Limón,048,Limón
+crop,Manzana,049,Manzana
+crop,Melón,050,Melón
+crop,Naranja,051,Naranja
+crop,Papaya,052,Papaya
+crop,Pera,053,Pera
+crop,Piña,054,Piña
+crop,Plátano,055,Plátanos
+crop,Sandía,056,Sandía
+crop,Uva,057,Uva
+crop,Calabacita,060,Calabacita
+crop,Cebolla,061,Cebolla
+crop,Chayote,062,Chayote
+crop,Tomate rojo (jitomate),070,Jitomate
+crop,Lechuga,071,Lechuga y col
+crop,Col (repollo),071,Lechuga y col
+crop,Nopalitos,072,Nopales
+crop,Ejote,067,Ejotes
+crop,Chile verde,063,Chile poblano
+crop,Chile verde,065,Chile serrano
+crop,Maíz grano,006,Maíz
+crop,Maíz grano,007,Masa y harinas de maíz
+crop,Maíz grano,014,Tortilla de maíz
+crop,Maíz grano,016,Tostadas
+crop,Trigo grano,005,Harinas de trigo
+crop,Trigo grano,015,Tortillas de harina de trigo
+crop,Trigo grano,011,Pasta para sopa
+crop,Trigo grano,008,Pan blanco
+crop,Trigo grano,009,Pan de caja
+crop,Trigo grano,010,Pan dulce
+crop,Trigo grano,004,Galletas
+crop,Arroz palay,001,Arroz
+crop,Frijol,068,Frijol
+crop,Frijol,069,Frijol procesado
+crop,Papa,073,Papa y otros tubérculos
+crop,Papa,074,Papas fritas
+crop,Pepino,075,Pepino
+crop,Tomate verde,076,Tomate verde
+crop,Caña de azúcar,082,Azúcar
+crop,Café cereza,096,Café soluble
+crop,Café cereza,097,Café tostado
+livestock,Ave | Carne,022,Pollo
+livestock,Ave | Huevo plato,031,Huevo
+livestock,Bovino | Carne,018,Carne de res
+livestock,Bovino | Carne,025,Vísceras de res
+livestock,Porcino | Carne,017,Carne de cerdo
+livestock,Porcino | Carne,043,Manteca de cerdo
+livestock,Porcino | Carne,019,"Carnes secas, procesadas y otros embutidos"
+livestock,Porcino | Carne,020,Chorizo
+livestock,Porcino | Carne,021,Jamón
+livestock,Porcino | Carne,023,Salchichas
+livestock,Porcino | Carne,024,Tocino
+livestock,Bovino | Leche,034,Leche pasteurizada y fresca
+livestock,Bovino | Leche,032,Leche en polvo
+livestock,Bovino | Leche,033,Leche evaporada y condensada
+livestock,Bovino | Leche,030,Crema y otros productos a base de leche
+livestock,Bovino | Leche,036,Queso amarillo
+livestock,Bovino | Leche,037,Queso fresco
+livestock,Bovino | Leche,038,Queso manchego y Chihuahua
+livestock,Bovino | Leche,039,Queso Oaxaca y asadero
+livestock,Bovino | Leche,040,Otros quesos
+livestock,Bovino | Leche,041,Yogurt
+livestock,Bovino | Leche,044,Mantequilla

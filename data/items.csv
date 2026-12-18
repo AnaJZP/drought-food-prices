@@ -1,0 +1,44 @@
+item,name,irrigation_share,import_share_pct,source_crops
+001,Arroz,0.856001,73.9,Arroz palay
+004,Galletas,0.95208,57.6,Trigo grano
+005,Harinas de trigo,0.95208,57.6,Trigo grano
+006,Maíz,0.487824,40.1,Maíz grano
+007,Masa y harinas de maíz,0.487824,40.1,Maíz grano
+008,Pan blanco,0.95208,57.6,Trigo grano
+009,Pan de caja,0.95208,57.6,Trigo grano
+010,Pan dulce,0.95208,57.6,Trigo grano
+011,Pasta para sopa,0.95208,57.6,Trigo grano
+014,Tortilla de maíz,0.487824,40.1,Maíz grano
+015,Tortillas de harina de trigo,0.95208,57.6,Trigo grano
+016,Tostadas,0.487824,40.1,Maíz grano
+045,Aguacate,0.4627,0,Aguacate
+046,Durazno,0.51993,12.8,Durazno
+047,Guayaba,0.979229,0.1,Guayaba
+048,Limón,0.643498,0.6,Limón
+049,Manzana,0.905432,28.2,Manzana
+050,Melón,0.973532,2.8,Melón
+051,Naranja,0.321489,0.6,Naranja
+052,Papaya,0.922844,0,Papaya
+053,Pera,0.195776,67.6,Pera
+054,Piña,0.229368,0,Piña
+055,Plátanos,0.547145,0,Plátano
+056,Sandía,0.804388,0.6,Sandía
+057,Uva,0.997577,18.7,Uva
+060,Calabacita,0.953529,0.3,Calabacita
+061,Cebolla,0.969607,5.2,Cebolla
+062,Chayote,0.269845,0,Chayote
+063,Chile poblano,0.963375,0.1,Chile verde
+065,Chile serrano,0.963375,0.1,Chile verde
+067,Ejotes,0.984215,0,Ejote
+068,Frijol,0.307505,16.3,Frijol
+069,Frijol procesado,0.307505,16.3,Frijol
+070,Jitomate,0.962715,0,Tomate rojo (jitomate)
+071,Lechuga y col,0.96207,8.7,Lechuga | Col (repollo)
+072,Nopales,0.203084,0,Nopalitos
+073,Papa y otros tubérculos,0.741249,6.7,Papa
+074,Papas fritas,0.741249,6.7,Papa
+075,Pepino,0.963006,0,Pepino
+076,Tomate verde,0.834122,0,Tomate verde
+082,Azúcar,0.503134,0,Caña de azúcar
+096,Café soluble,0.00190911,14.8,Café cereza
+097,Café tostado,0.00190911,14.8,Café cereza
